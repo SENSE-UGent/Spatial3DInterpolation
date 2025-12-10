@@ -2,6 +2,18 @@
 
 This guide helps you migrate your existing Python files and notebooks into the package structure.
 
+## Important: Version Compatibility
+
+Your code was developed and tested with:
+- **Python 3.9.9**
+- **NumPy 1.21.5**
+
+The package configuration has been set to require:
+- Python >= 3.9
+- NumPy >= 1.21.5, < 2.0
+
+This ensures compatibility with your existing code while allowing minor updates.
+
 ## Step 1: Organize Your Code
 
 You mentioned you have:

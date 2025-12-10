@@ -12,6 +12,12 @@ Spatial3DInterpolation package featuring a core three-dimensional Inverse Distan
 
 ## Installation
 
+### Requirements
+
+- Python 3.9 or higher (developed and tested with Python 3.9.9)
+- NumPy 1.21.5 or higher (tested with 1.21.5)
+- SciPy 1.7.0 or higher
+
 ### From Source
 
 Clone the repository and install in development mode:

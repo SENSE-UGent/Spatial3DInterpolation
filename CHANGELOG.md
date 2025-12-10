@@ -15,9 +15,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Comprehensive documentation (README, MIGRATION_GUIDE, QUICK_START, CONTRIBUTING)
 - Example notebook template
 - Requirements management (requirements.txt, requirements-dev.txt)
+- Version compatibility: Python 3.9+ and NumPy 1.21.5+ (tested with Python 3.9.9 and NumPy 1.21.5)
 
 ### Changed
-- N/A
+- Updated Python requirement to >=3.9 (original code developed with Python 3.9.9)
+- Set NumPy requirement to >=1.21.5, <2.0 (original code tested with NumPy 1.21.5)
 
 ### Deprecated
 - N/A
