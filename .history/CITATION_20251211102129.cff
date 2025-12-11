@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the code and the following publication."
+authors:
+  - family-names: "De Weerdt"
+    given-names: "P."
+    orcid: "YOUR-ORCID-ID" # <<< IMPORTANT: Replace with your actual ORCID
+  - family-names: "Verhegge"
+    given-names: "J."
+  - family-names: "De Smedt"
+    given-names: "P."
+  - family-names: "Van Haren"
+    given-names: "T."
+  - family-names: "De Koninck"
+    given-names: "R."
+  - family-names: "Van De Vijver"
+    given-names: "E."
+title: "Spatial3DInterpolation: A Python Package for 3D Inverse Distance Weighting Interpolation"
+version: 0.1.0 # This should match your package version
+doi: "10.1007/s11004-025-10216-2"
+date-released: 2025-07-15 # Approximate publication date of the paper
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "De Weerdt"
+      given-names: "P."
+    - family-names: "Verhegge"
+      given-names: "J."
+    - family-names: "De Smedt"
+      given-names: "P."
+    - family-names: "Van Haren"
+      given-names: "T."
+    - family-names: "De Koninck"
+      given-names: "R."
+    - family-names: "Van De Vijver"
+      given-names: "E."
+  title: "Three-Dimensional Spatial Reconstruction of Buried Peat Based on Legacy Borehole Data"
+  journal: "Mathematical Geosciences"
+  year: 2025
+  doi: "10.1007/s11004-025-10216-2"

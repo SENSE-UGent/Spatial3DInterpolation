@@ -8,13 +8,13 @@ Inverse Distance Weighting (IDW) with advanced features including:
 - Ellipsoid search neighborhood for local interpolation
 """
 
-__version__ = "0.1.0"
-__author__ = "SENSE-UGent"
+__version__ = "0.1.1"
+__author__ = "Pablo De Weerdt (SENSE-UGent)"
 
 # Import main components (to be added when modules are created)
-# from .interpolation import IDW3D
+from .interpolation import interpolate_idw_3d
 # from .optimization import optimize_parameters
-# from .utils import ellipsoid_search
+from .utils import is_within_ellipsoid, filter_data
 
 __all__ = [
     "__version__",

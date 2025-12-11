@@ -10,13 +10,31 @@ Spatial3DInterpolation package featuring a core three-dimensional Inverse Distan
 - **Ellipsoid Search Neighborhood**: Advanced local interpolation with ellipsoidal search regions
 - **Easy to Use**: Simple API for fitting and predicting
 
+## 📝 Citation
+
+If you use this package in your research, please cite the following paper:
+
+**Full Reference:**
+De Weerdt, P., Verhegge, J., De Smedt, P., Van Haren, T., De Koninck, R., & Van De Vijver, E. (2025). *Three-Dimensional Spatial Reconstruction of Buried Peat Based on Legacy Borehole Data*. Mathematical Geosciences. \
+**DOI:** [10.1007/s11004-025-10216-2](https://doi.org/10.1007/s11004-025-10216-2)
+
+**BibTeX:**
+```bibtex
+@article{DeWeerdt2025Spatial3D,
+  title={Three-Dimensional Spatial Reconstruction of Buried Peat Based on Legacy Borehole Data},
+  author={De Weerdt, P. and Verhegge, J. and De Smedt, P. and Van Haren, T. and De Koninck, R. and Van De Vijver, E.},
+  journal={Mathematical Geosciences},
+  year={2025},
+  doi={10.1007/s11004-025-10216-2}
+}
+```
 ## Installation
 
 ### Requirements
 
-- Python 3.9 or higher (developed and tested with Python 3.9.9)
-- NumPy 1.21.5 or higher (tested with 1.21.5)
-- SciPy 1.7.0 or higher
+- Python 3.12 or higher (developed and tested with Python 3.12)
+- NumPy >=1.26.0,<3.0
+- SciPy >=1.12.0
 
 ### From Source
 

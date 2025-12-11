@@ -5,9 +5,9 @@ Welcome to the Spatial3DInterpolation package! This guide will help you get star
 ## Version Information
 
 This package is configured for:
-- **Python 3.9+** (developed/tested with Python 3.9.9)
-- **NumPy 1.21.5+** (developed/tested with NumPy 1.21.5)
-- **SciPy 1.7.0+**
+- **Python >=3.12** (developed/tested with Python 3.9.9)
+- **NumPy >=1.26.0,<3.0** (developed/tested with NumPy 1.21.5)
+- **SciPy >=1.12.0**
 
 ## What Was Created
 

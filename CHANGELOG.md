@@ -57,24 +57,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Fixed**: Bug fixes
 - **Security**: Security vulnerability fixes
 
-### Example Entry
+# Changelog
 
-```markdown
-## [1.2.0] - 2025-12-15
+## [0.1.1] - 2025-12-11
 
 ### Added
-- Anisotropic IDW interpolation support
-- Ellipsoid search with rotation matrices
-- Cross-validation for parameter optimization
-
-### Changed
-- Improved performance of distance calculations by 30%
-- Updated API for IDW3D class initialization
+- **Core 3D Interpolation:** Implemented the primary Inverse Distance Weighting (IDW) algorithm (`interpolate_idw_3d`) with anisotropic power components.
+- **Package Structure:** Established a modern, production-ready Python package structure using `pyproject.toml` (PEP 621) and the `src/` directory layout.
+- **Modularity:** Introduced specialized modules for clean separation of concerns:
+    - `interpolation.py`: Core algorithm logic.
+    - `optimization.py`: Placeholder for parameter assessment/optimization.
+    - `utils.py`: Helper functions for geometric calculations (e.g., `is_within_ellipsoid`, `filter_data_by_xy_density`).
+- **Dependencies:** Configured core scientific dependencies (`numpy`, `scipy`) and development tools (`pytest`, `black`, `mypy`) for Python 3.12 compatibility.
+- **Documentation & Citation:** Added comprehensive `README.md`, `CITATION.cff`, and finalized docstrings referencing the published methodology.
 
 ### Fixed
-- Fixed bug in boundary conditions for ellipsoid search
-- Corrected handling of duplicate points
+- **Module Imports:** Resolved `NameError` issues by adding explicit `import numpy as np` statements to all relevant sub-modules (`utils.py`).
 
-### Security
-- Updated numpy dependency to address CVE-XXXX-XXXX
-```
+### Changed
+- **Development Environment:** Moved the project environment target to Python 3.12.
+- **Configuration:** Updated `pyproject.toml` constraints for better modern dependency management (NumPy >= 1.26.0, SciPy >= 1.12.0).
+
+---
