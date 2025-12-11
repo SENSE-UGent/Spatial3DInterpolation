@@ -62,26 +62,6 @@ To run the example notebooks:
 pip install -e ".[examples]"
 ```
 
-## Quick Start
-
-```python
-import spatial3dinterpolation as s3d
-import numpy as np
-
-# Your code here - example structure:
-# Create sample 3D points and values
-# points = np.array([[x1, y1, z1], [x2, y2, z2], ...])
-# values = np.array([v1, v2, ...])
-
-# Initialize and fit interpolator
-# interpolator = s3d.IDW3D(power=2.0)
-# interpolator.fit(points, values)
-
-# Predict at new locations
-# query_points = np.array([[x, y, z], ...])
-# predictions = interpolator.predict(query_points)
-```
-
 ## Project Structure
 
 ```
@@ -97,30 +77,6 @@ Spatial3DInterpolation/
 ├── requirements.txt            # Core dependencies
 └── README.md                   # This file
 ```
-
-## Migrating Your Code
-
-If you have existing Python files (`.py`) and notebooks (`.ipynb`):
-
-1. **Place your main implementation** in the appropriate module:
-   - Core interpolation logic → `src/spatial3dinterpolation/interpolation.py`
-   - Optimization functions → `src/spatial3dinterpolation/optimization.py`
-   - Helper functions → `src/spatial3dinterpolation/utils.py`
-
-2. **Update the package `__init__.py`** to export your main classes/functions:
-   ```python
-   from .interpolation import IDW3D
-   from .optimization import optimize_parameters
-   ```
-
-3. **Place your notebook** in the `examples/` directory
-
-4. **Update imports** in your notebook:
-   ```python
-   import spatial3dinterpolation as s3d
-   # or
-   from spatial3dinterpolation import IDW3D
-   ```
 
 ## Development
 
