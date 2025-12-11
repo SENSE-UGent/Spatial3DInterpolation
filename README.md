@@ -66,16 +66,23 @@ pip install -e ".[examples]"
 
 ```
 Spatial3DInterpolation/
-├── src/spatial3dinterpolation/  # Main package source code
-│   ├── __init__.py              # Package initialization
+├── src/spatial3dinterpolation/  # Main Python package source code
+│   ├── __init__.py              # Package initialization (exports public functions)
 │   ├── interpolation.py         # Core IDW3D interpolation algorithms
-│   ├── optimization.py          # Parameter optimization functions
-│   └── utils.py                 # Utility functions (ellipsoid search, etc.)
-├── examples/                    # Example notebooks and scripts
-├── tests/                       # Unit tests
-├── pyproject.toml              # Package configuration and metadata
-├── requirements.txt            # Core dependencies
-└── README.md                   # This file
+│   ├── optimization.py          # Parameter optimization functions (anisotropy)
+│   └── utils.py                 # Utility functions (ellipsoid search, distance, filtering)
+├── examples/                    # Example Jupyter notebooks and usage scripts
+├── tests/                       # Unit tests for core functions (run via pytest)
+├── **.github/**                   # (Future) GitHub Actions workflows for CI/CD
+├── **.gitignore**                 # Files ignored by Git (e.g., virtual environments)
+├── **CITATION.cff**               # GitHub's standard citation file for paper reference
+├── **CHANGELOG.md**               # Version history and summary of changes (v0.1.1+)
+├── **CONTRIBUTING.md**            # Guidelines for submitting contributions
+├── **LICENSE**                    # Licensing information for the code (e.g., MIT)
+├── **pyproject.toml**             # Modern package configuration (PEP 621) and tool settings (Black, MyPy)
+├── **requirements.txt**           # Core runtime dependencies (NumPy, SciPy)
+├── **requirements-dev.txt**       # Development dependencies (pytest, black, flake8)
+└── **README.md**                  # This file (project entry point)
 ```
 
 ## Development
