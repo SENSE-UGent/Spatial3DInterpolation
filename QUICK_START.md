@@ -5,7 +5,7 @@ Welcome to the Spatial3DInterpolation package! This guide will help you get star
 ## Version Information
 
 This package is configured for:
-- **Python >=3.12** (developed/tested with Python 3.9.9)
+- **Python >=3.12** (initially developed/tested with Python 3.9.9)
 - **NumPy >=1.26.0,<3.0** (developed/tested with NumPy 1.21.5)
 - **SciPy >=1.12.0**
 
@@ -98,8 +98,8 @@ Edit `src/spatial3dinterpolation/__init__.py`:
 Spatial3DInterpolation - 3D Inverse Distance Weighting (IDW) Interpolation Package
 """
 
-__version__ = "0.1.0"
-__author__ = "SENSE-UGent"
+__version__ = "0.2.0"
+__author__ = "Pablo De Weerdt (SENSE-UGent)"
 
 # Import your main components
 from .interpolation import IDW3D

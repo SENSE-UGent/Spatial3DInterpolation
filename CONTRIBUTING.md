@@ -6,7 +6,7 @@ Thank you for your interest in contributing to Spatial3DInterpolation! This docu
 
 ### Prerequisites
 
-- Python 3.9 or higher (developed and tested with Python 3.9.9)
+- Python 3.9 or higher (developed and tested with Python 3.9.9 and tested with 3.12)
 - NumPy 1.21.5 or higher (tested with NumPy 1.21.5)
 - Git
 - pip

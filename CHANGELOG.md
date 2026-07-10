@@ -79,3 +79,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Configuration:** Updated `pyproject.toml` constraints for better modern dependency management (NumPy >= 1.26.0, SciPy >= 1.12.0).
 
 ---
+
+## [0.2.0] - 2026-07-08
+
+### Added
+- **Modularity:** 
+    - `clhs.py`: updated clhs package implementation
+    - `validation.py`: validation function added within sensitivity analysis framework
+    - `utils.py`: updated with additional funcitons for plotting and processing
+- **Examples** 
+    - `clhss.ipynb`: notebook of clhss usage
+    - `data_preprocessing.ipynb`: notebook of data preprocessing
+    - `distribution_comparison.ipynb`: notebook of distribution comparison
+    - `validation_visualisation.ipynb`: notebook of validation and visualisation
+    
+
+---

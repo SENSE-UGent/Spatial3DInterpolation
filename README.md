@@ -115,7 +115,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Authors
 
-SENSE-UGent
+Pablo De Weerdt (SENSE-UGent)
 
 ## Acknowledgments
 

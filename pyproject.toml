@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "spatial3dinterpolation"
-version = "0.1.1"
+version = "0.2.0"
 description = "Spatial3DInterpolation package featuring a core three-dimensional Inverse Distance Weighting (IDW) interpolation algorithm"
 readme = "README.md"
 authors = [
@@ -38,6 +38,11 @@ examples = [
     "jupyter>=1.0",
     "matplotlib>=3.8",
     "pandas>=2.2",
+    "tqdm>=4.66.5",
+    "seaborn>=0.13",
+    "geopandas>=0.14.3",
+    "pyarrow>=14.0.0"
+
 ]
 
 [project.urls]

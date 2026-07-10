@@ -14,3 +14,6 @@ mypy>=1.8
 jupyter>=1.0
 matplotlib>=3.8
 pandas>=2.2
+seaborn>=0.13
+geopandas>=0.14.3
+pyarrow>=14.0.0
