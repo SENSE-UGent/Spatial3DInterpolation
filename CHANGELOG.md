@@ -12,9 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Package configuration with pyproject.toml
 - Module structure for interpolation, optimization, and utilities
 - Basic test infrastructure with pytest
-- Comprehensive documentation (README, MIGRATION_GUIDE, QUICK_START, CONTRIBUTING)
-- Example notebook template
-- Requirements management (requirements.txt, requirements-dev.txt)
+- Comprehensive README documentation
 - Version compatibility: Python 3.9+ and NumPy 1.21.5+ (tested with Python 3.9.9 and NumPy 1.21.5)
 
 ### Changed
@@ -40,22 +38,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Basic package scaffolding
 
 ---
-
-## How to Update This Changelog
-
-### Version Format
-- Use semantic versioning: MAJOR.MINOR.PATCH
-- MAJOR: Incompatible API changes
-- MINOR: New functionality (backwards compatible)
-- PATCH: Bug fixes (backwards compatible)
-
-### Categories
-- **Added**: New features
-- **Changed**: Changes in existing functionality
-- **Deprecated**: Soon-to-be removed features
-- **Removed**: Removed features
-- **Fixed**: Bug fixes
-- **Security**: Security vulnerability fixes
 
 # Changelog
 

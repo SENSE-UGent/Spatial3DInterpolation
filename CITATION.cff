@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite both the code and the following publication."
+message: "If you use this software, please cite the publication corresponding to the functionality used."
 authors:
   - family-names: "De Weerdt"
     given-names: "P."
@@ -15,7 +15,7 @@ authors:
   - family-names: "Van De Vijver"
     given-names: "E."
 title: "Spatial3DInterpolation: A Python Package for 3D Inverse Distance Weighting Interpolation"
-version: 0.1.0 # This should match your package version
+version: 0.2.0 # This should match your package version
 doi: "10.1007/s11004-025-10216-2"
 date-released: 2025-07-15 # Approximate publication date of the paper
 preferred-citation:
@@ -37,3 +37,18 @@ preferred-citation:
   journal: "Mathematical Geosciences"
   year: 2025
   doi: "10.1007/s11004-025-10216-2"
+references:
+  - type: article
+    authors:
+      - family-names: "De Weerdt"
+        given-names: "Pablo"
+      - family-names: "Luca"
+        given-names: "Stijn"
+      - family-names: "Lin"
+        given-names: "Lin"
+      - family-names: "Van De Vijver"
+        given-names: "Ellen"
+    title: "Conditioned Subsampling of Legacy Boreholes for Subsurface Model Validation"
+    journal: "Geoscientific Model Development"
+    year: 2026
+    status: "submitted"

@@ -7,28 +7,25 @@ for performing 3D spatial interpolation.
 """
 
 import numpy as np
-# Import necessary helpers from the local package
 from .utils import filter_data, is_within_ellipsoid
 
 def interpolate_idw_3d(data, grid_points, power_xy, power_z, max_points, min_points, search_radii, max_points_per_xy):
     """
-    :param data: pandas DataFrame with the spatial data
-    :param grid_points: pandas DataFrame with the locations for idw
-    :param data_x_col: name of the x coordinate column
-    :param data_y_col: name of the y coordinate column
-    :param data_z_col: name of the z coordinate column
-    :param grid_x_col: name of the x coordinate column for locations for idw
-    :param grid_y_col: name of the y coordinate column for locations for idw
-    :param grid_z_col: name of the z coordinate column for locations for idw
-    :param o_col: name of the property column
+    Anisotropic 3D inverse distance weighting, with a power that varies with
+    the inclination between the xy-plane (power_xy) and the vertical (power_z).
+
+    :param data: pandas DataFrame with the observations, with coordinate
+        columns 'x', 'y', 'z' and the property column 'o'
+    :param grid_points: pandas DataFrame with the locations for idw, with
+        coordinate columns 'x', 'y', 'z'
     :param power_xy: power of the inverse distance weighting in the xy plane
     :param power_z: power of the inverse distance weighting in the z direction
-    :param max_points: maximum number of points to use for idw 
+    :param max_points: maximum number of points to use for idw
     :param min_points: minimum number of points to use for idw
     :param search_radii: maximum anisotropic search radii
     :param max_points_per_xy: maximum number of points per unique (x,y) location
-    :return: None
-    grid_points['idw' + str(power) + o_col]: pandas DataFrame with the idw values
+    :return: None. The interpolated values are written to the column 'p' of
+        grid_points
     """
 
     data = data.dropna(subset='o')
@@ -51,9 +48,9 @@ def interpolate_idw_3d(data, grid_points, power_xy, power_z, max_points, min_poi
         o_values_ellips = data_full[within_ellipsoid_mask, 3]
         o_values = o_values_ellips[sorted_indices]
         n_near_data = len(near_data)
-        
+
         if n_near_data < min_points:
-            
+
             # If no sufficient valid neighbors found, append NaN value
             p_list.append(np.nan)
             print("warning: insufficient points, a nan value was returned")
@@ -67,20 +64,20 @@ def interpolate_idw_3d(data, grid_points, power_xy, power_z, max_points, min_poi
             # Extract the corresponding data from data_coords using the valid_neighbors_indices
             valid_neighbors_data = sorted_points[filtered_indices, :]
 
-             #extract the o_values from data using the valid_neighbors_indices
-            o_values = o_values[filtered_indices] 
-            
+            # Extract the corresponding o values
+            o_values = o_values[filtered_indices]
+
             planar_distances = np.linalg.norm(valid_neighbors_data[:, 0:2] - grid_point[:2], axis=1)
             vertical_distances = np.abs(valid_neighbors_data[:, 2] - grid_point[2])
 
-           # Calculate the inclination angle in radians (0° to 90°)
+            # Inclination angle (0° to 90°)
             inclination_angle = np.arctan2(vertical_distances, planar_distances)
-            inclination_angle = np.degrees(inclination_angle)  # Convert to degrees
+            inclination_angle = np.degrees(inclination_angle)
 
             # Calculate intermediate power values based on the inclination angle
             power = power_xy + (power_z - power_xy) * (inclination_angle / 90.0)
 
-            # Calculate the inverse squared distances with angle-dependent power
+            # Inverse distances with angle-dependent power
             inv_powered_distances = np.where(filtered_distances != 0, 1 / (filtered_distances ** power), 0)
 
             # Normalize the weights

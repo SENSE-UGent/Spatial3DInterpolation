@@ -207,9 +207,19 @@ marimo/_lsp/
 __marimo__/
 
 
-# data files
+# data files (read from Zenodo or written by the example notebooks)
 examples/Data/
+examples/input data/
+examples/Preprocessed/
+examples/Subsamples/
+examples/Predicted/
+examples/Study and model area/
 *.parquet
 *.csv
 
 examples/predictions.ipynb
+
+.history/
+
+# vscode folder
+.vscode/

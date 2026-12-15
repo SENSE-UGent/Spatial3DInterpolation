@@ -4,19 +4,21 @@ Spatial3DInterpolation - 3D Inverse Distance Weighting (IDW) Interpolation Packa
 This package provides tools for three-dimensional spatial interpolation using
 Inverse Distance Weighting (IDW) with advanced features including:
 - Anisotropic power components
-- Parameter optimization
 - Ellipsoid search neighborhood for local interpolation
+
+It also provides conditioned Latin hypercube subsampling (cLHS) and
+validation metrics.
 """
 
 __version__ = "0.2.0"
 __author__ = "Pablo De Weerdt (SENSE-UGent)"
 
-# Import main components (to be added when modules are created)
 from .interpolation import interpolate_idw_3d
 from .clhs import clhs
 from .validation import calculate_metrics
-# from .optimization import optimize_parameters
-from .utils import is_within_ellipsoid, filter_data, corrfunc, custom_hist, progress_bar, plot_metric_grid
+from .utils import (is_within_ellipsoid, filter_data, corrfunc, custom_hist, progress_bar,
+                    plot_metric_grid, evaluate_continuous_replications, plot_relative_reduction,
+                    fetch_from_zenodo)
 
 __all__ = [
     "__version__",
@@ -29,5 +31,8 @@ __all__ = [
     "custom_hist",
     "progress_bar",
     "calculate_metrics",
-    "plot_metric_grid"
+    "plot_metric_grid",
+    "evaluate_continuous_replications",
+    "plot_relative_reduction",
+    "fetch_from_zenodo",
 ]

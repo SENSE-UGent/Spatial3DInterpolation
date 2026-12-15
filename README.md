@@ -1,14 +1,14 @@
 # Spatial3DInterpolation
 
-Spatial3DInterpolation package featuring a core three-dimensional Inverse Distance Weighting (IDW) interpolation algorithm. Includes advanced 3D features like anisotropic power components, parameter optimization, and an ellipsoid search neighborhood for local interpolation.
+Spatial3DInterpolation package featuring a core three-dimensional Inverse Distance Weighting (IDW) interpolation algorithm. Includes advanced 3D features like anisotropic power components and an ellipsoid search neighborhood for local interpolation, as well as conditioned Latin hypercube subsampling (cLHS) and validation metrics.
 
 ## Features
 
 - **3D Inverse Distance Weighting (IDW)**: Core interpolation algorithm for 3D spatial data
 - **Anisotropic Power Components**: Support for direction-dependent weighting
-- **Parameter Optimization**: Automated tuning of interpolation parameters
 - **Ellipsoid Search Neighborhood**: Advanced local interpolation with ellipsoidal search regions
-- **Easy to Use**: Simple API for fitting and predicting
+- **Conditioned Latin Hypercube Sampling (cLHS)**: Representative subsampling with continuous and categorical covariates
+- **Validation Metrics**: Error and correlation metrics for observed vs predicted values
 
 ## 📝 Citation
 
@@ -28,6 +28,12 @@ De Weerdt, P., Verhegge, J., De Smedt, P., Van Haren, T., De Koninck, R., & Van 
   doi={10.1007/s11004-025-10216-2}
 }
 ```
+
+### Additional citations by feature
+
+- **3D interpolation** (`interpolation.py` and the anisotropic IDW notebook): cite De Weerdt et al. (2025), listed above.
+- **Conditional Latin hypercube sampling** (`clhs.py` and CLHS notebooks): also cite De Weerdt, Luca, Lin, and Van De Vijver (2026), *Conditioned Subsampling of Legacy Boreholes for Subsurface Model Validation*, submitted to *Geoscientific Model Development*.
+
 ## Installation
 
 ### Requirements
@@ -69,20 +75,17 @@ Spatial3DInterpolation/
 ├── src/spatial3dinterpolation/  # Main Python package source code
 │   ├── __init__.py              # Package initialization (exports public functions)
 │   ├── interpolation.py         # Core IDW3D interpolation algorithms
-│   ├── optimization.py          # Parameter optimization functions (anisotropy)
-│   └── utils.py                 # Utility functions (ellipsoid search, distance, filtering)
+│   ├── clhs.py                  # Conditioned Latin hypercube sampling
+│   ├── validation.py            # Validation metrics
+│   └── utils.py                 # Utility functions (ellipsoid search, filtering, plotting)
 ├── examples/                    # Example Jupyter notebooks and usage scripts
 ├── tests/                       # Unit tests for core functions (run via pytest)
-├── **.github/**                   # (Future) GitHub Actions workflows for CI/CD
-├── **.gitignore**                 # Files ignored by Git (e.g., virtual environments)
-├── **CITATION.cff**               # GitHub's standard citation file for paper reference
-├── **CHANGELOG.md**               # Version history and summary of changes (v0.1.1+)
-├── **CONTRIBUTING.md**            # Guidelines for submitting contributions
-├── **LICENSE**                    # Licensing information for the code (e.g., MIT)
-├── **pyproject.toml**             # Modern package configuration (PEP 621) and tool settings (Black, MyPy)
-├── **requirements.txt**           # Core runtime dependencies (NumPy, SciPy)
-├── **requirements-dev.txt**       # Development dependencies (pytest, black, flake8)
-└── **README.md**                  # This file (project entry point)
+├── .gitignore                   # Files ignored by Git (e.g., virtual environments)
+├── CITATION.cff                 # GitHub's standard citation file for paper reference
+├── CHANGELOG.md                 # Version history and summary of changes (v0.1.1+)
+├── LICENSE                      # Licensing information for the code (e.g., MIT)
+├── pyproject.toml               # Modern package configuration (PEP 621) and tool settings (Black, MyPy)
+└── README.md                    # This file (project entry point)
 ```
 
 ## Development
@@ -105,10 +108,6 @@ black src/ tests/
 mypy src/
 ```
 
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -117,7 +116,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 Pablo De Weerdt (SENSE-UGent)
 
-## Acknowledgments
+## Acknowledgements
 
-- Implements 3D Inverse Distance Weighting interpolation with advanced features
-- Designed for spatial analysis and geoscience applications
+AI tools GitHub Copilot and VSCode Auto Models were used in the development of this repository. The generated content was carefully implemented and reviewed by the author.
