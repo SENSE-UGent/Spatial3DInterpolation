@@ -32,41 +32,61 @@ De Weerdt, P., Verhegge, J., De Smedt, P., Van Haren, T., De Koninck, R., & Van 
 ### Additional citations by feature
 
 - **3D interpolation** (`interpolation.py` and the anisotropic IDW notebook): cite De Weerdt et al. (2025), listed above.
-- **Conditional Latin hypercube sampling** (`clhs.py` and CLHS notebooks): also cite De Weerdt, Luca, Lin, and Van De Vijver (2026), *Conditioned Subsampling of Legacy Boreholes for Subsurface Model Validation*, submitted to *Geoscientific Model Development*.
+- **Conditional Latin hypercube sampling** (`clhs.py` and CLHS notebooks): also cite De Weerdt, Luca, Lin, and Van De Vijver (submitted), *Conditioned Subsampling of Legacy Boreholes for Subsurface Model Validation*, *Geoscientific Model Development*.
 
 ## Installation
 
 ### Requirements
 
-- Python 3.12 or higher (developed and tested with Python 3.12)
-- NumPy >=1.26.0,<3.0
-- SciPy >=1.12.0
+- Python 3.12 (developed and tested with Python 3.12)
+- The Python packages listed in `pyproject.toml`; they are installed automatically with pip (see below)
 
-### From Source
+### Quick start (example notebooks)
 
-Clone the repository and install in development mode:
+Create a new environment, install the code with the example dependencies, and register the environment as a Jupyter kernel:
 
 ```bash
 git clone https://github.com/SENSE-UGent/Spatial3DInterpolation.git
 cd Spatial3DInterpolation
+conda create -n spatial-interp-312 python=3.12
+conda activate spatial-interp-312
+pip install -e ".[examples]"
+python -m ipykernel install --user --name spatial-interp-312
+jupyter lab examples
+```
+
+Open the notebooks from the `examples` folder and select the `spatial-interp-312` kernel. Instead of conda, any Python 3.12 virtual environment works (`python -m venv .venv`).
+
+### Other installation options
+
+Only the code (no notebook dependencies):
+
+```bash
 pip install -e .
 ```
 
-### With Development Dependencies
-
-To install with development tools (testing, linting, etc.):
+With development tools (testing, linting, etc.):
 
 ```bash
 pip install -e ".[dev]"
 ```
 
-### With Example Dependencies
+## Example Notebooks
 
-To run the example notebooks:
+| Notebook | Content | Notes |
+|---|---|---|
+| `anisotropic_IDW_interp` | 3D anisotropic IDW interpolation | Synthetic data, no download |
+| `1_data_preprocessing` | Preprocessing and exploratory analysis of the borehole data | |
+| `2_cLhss` | Conditioned Latin hypercube subsampling | The full subsampling takes a few hours; its result is on Zenodo, so notebooks 3 to 5 do not need this run |
+| `3_distribution_comparison` | Distributions of the subsamples | |
+| `4_predictions` | Ordinary kriging predictions | Requires IsatisPy (see below) |
+| `5_validation_visualisation` | Validation metrics and figures | Downloads the predictions (about 550 MB) |
 
-```bash
-pip install -e ".[examples]"
-```
+## Example Data
+
+The example notebooks download their data from Zenodo ([record 21296214](https://zenodo.org/records/21296214)) the first time they are run, and store them in `examples/Data/`. Set `CHECK_LOCAL = False` in a notebook to download the data again.
+
+Notebook 4 (`4_predictions`) requires IsatisPy (Geovariances), which is not included in this repository and runs in its own environment. Its predictions are available on Zenodo, so the validation results (notebook 5) can be reproduced without IsatisPy.
 
 ## Project Structure
 
@@ -78,7 +98,7 @@ Spatial3DInterpolation/
 │   ├── clhs.py                  # Conditioned Latin hypercube sampling
 │   ├── validation.py            # Validation metrics
 │   └── utils.py                 # Utility functions (ellipsoid search, filtering, plotting)
-├── examples/                    # Example Jupyter notebooks and usage scripts
+├── examples/                    # Example Jupyter notebooks (data are downloaded from Zenodo)
 ├── tests/                       # Unit tests for core functions (run via pytest)
 ├── .gitignore                   # Files ignored by Git (e.g., virtual environments)
 ├── CITATION.cff                 # GitHub's standard citation file for paper reference
@@ -118,4 +138,4 @@ Pablo De Weerdt (SENSE-UGent)
 
 ## Acknowledgements
 
-AI tools GitHub Copilot and VSCode Auto Models were used in the development of this repository. The generated content was carefully implemented and reviewed by the author.
+AI tools GitHub Copilot, VSCode Auto Models and Claude (Anthropic, via Claude Code) were used in the development of this repository, including refactoring, checking and test runs of the code. The generated content was carefully implemented and reviewed by the author.

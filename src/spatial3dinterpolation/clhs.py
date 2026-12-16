@@ -8,7 +8,7 @@ The following functions have been updated by Pablo De Weerdt to allow for error-
     - clhs
 
 If you use the CLHS functionality, also cite: De Weerdt, P., Luca, S., Lin, L.,
-and Van De Vijver, E. (2026), "Conditioned Subsampling of Legacy Boreholes for
+and Van De Vijver, E. (submitted), "Conditioned Subsampling of Legacy Boreholes for
 Subsurface Model Validation," submitted to Geoscientific Model Development.
 
 

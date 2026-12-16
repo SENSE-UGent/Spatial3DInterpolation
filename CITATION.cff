@@ -3,7 +3,7 @@ message: "If you use this software, please cite the publication corresponding to
 authors:
   - family-names: "De Weerdt"
     given-names: "P."
-    orcid: "https://orcid.org/0000-0003-3941-7199" # <<< IMPORTANT: Replace with your actual ORCID
+    orcid: "https://orcid.org/0000-0003-3941-7199"
   - family-names: "Verhegge"
     given-names: "J."
   - family-names: "De Smedt"
@@ -15,9 +15,9 @@ authors:
   - family-names: "Van De Vijver"
     given-names: "E."
 title: "Spatial3DInterpolation: A Python Package for 3D Inverse Distance Weighting Interpolation"
-version: 0.2.0 # This should match your package version
+version: 0.3.0
 doi: "10.1007/s11004-025-10216-2"
-date-released: 2025-07-15 # Approximate publication date of the paper
+date-released: 2026-12-16
 preferred-citation:
   type: article
   authors:
@@ -50,5 +50,4 @@ references:
         given-names: "Ellen"
     title: "Conditioned Subsampling of Legacy Boreholes for Subsurface Model Validation"
     journal: "Geoscientific Model Development"
-    year: 2026
     status: "submitted"
