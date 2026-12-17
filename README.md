@@ -12,7 +12,12 @@ Spatial3DInterpolation package featuring a core three-dimensional Inverse Distan
 
 ## 📝 Citation
 
-If you use this package in your research, please cite the following paper:
+If you use the cLhss.py functions in your research, please cite the following paper:
+
+**Full Reference:**
+De Weerdt, P., Luca, S., Lin, L., Van De Vijver, E.(submitted). *Conditioned Subsampling of Legacy Boreholes for Subsurface Model Validation*. Geoscientific Model Development. \
+
+If you use the interpolation functions from interpolation.py in your research, please cite the following paper:
 
 **Full Reference:**
 De Weerdt, P., Verhegge, J., De Smedt, P., Van Haren, T., De Koninck, R., & Van De Vijver, E. (2025). *Three-Dimensional Spatial Reconstruction of Buried Peat Based on Legacy Borehole Data*. Mathematical Geosciences. \
