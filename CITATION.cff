@@ -12,20 +12,6 @@ authors:
   - family-names: "De Weerdt"
     given-names: "P."
     orcid: "https://orcid.org/0000-0003-3941-7199"
-  - family-names: "Verhegge"
-    given-names: "J."
-  - family-names: "De Smedt"
-    given-names: "P."
-  - family-names: "Van Haren"
-    given-names: "T."
-  - family-names: "De Koninck"
-    given-names: "R."
-  - family-names: "Luca"
-    given-names: "S."
-  - family-names: "Lin"
-    given-names: "L."
-  - family-names: "Van De Vijver"
-    given-names: "E."
 version: 0.3.0
 date-released: 2026-12-18
 license: MIT
