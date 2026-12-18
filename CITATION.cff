@@ -1,5 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the publication corresponding to the functionality used."
+title: "Spatial3DInterpolation: 3D inverse distance weighting interpolation, conditioned Latin hypercube subsampling and validation sensitivity analysis"
+abstract: >-
+  Python code for three-dimensional inverse distance weighting (IDW) interpolation with
+  anisotropic power components and an ellipsoid search neighbourhood, conditioned Latin
+  hypercube subsampling (cLHS) of legacy borehole data with continuous and categorical
+  covariates, and validation metrics for a sensitivity analysis of subsampling methods
+  and sizes in subsurface model validation. Example notebooks reproduce the analyses of
+  the associated publications.
 authors:
   - family-names: "De Weerdt"
     given-names: "P."
@@ -12,12 +20,24 @@ authors:
     given-names: "T."
   - family-names: "De Koninck"
     given-names: "R."
+  - family-names: "Luca"
+    given-names: "S."
+  - family-names: "Lin"
+    given-names: "L."
   - family-names: "Van De Vijver"
     given-names: "E."
-title: "Spatial3DInterpolation: A Python Package for 3D Inverse Distance Weighting Interpolation"
 version: 0.3.0
-doi: "10.1007/s11004-025-10216-2"
-date-released: 2026-12-16
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/SENSE-UGent/Spatial3DInterpolation"
+keywords:
+  - "3D interpolation"
+  - "inverse distance weighting"
+  - "conditioned Latin hypercube sampling"
+  - "subsampling"
+  - "model validation"
+  - "sensitivity analysis"
+  - "legacy borehole data"
 preferred-citation:
   type: article
   authors:
@@ -51,7 +71,6 @@ references:
     title: "Conditioned Subsampling of Legacy Boreholes for Subsurface Model Validation"
     journal: "Geoscientific Model Development"
     status: "submitted"
-
   - type: data
     authors:
       - family-names: "De Weerdt"
@@ -68,3 +87,26 @@ references:
     doi: "10.5281/zenodo.21296214"
     url: "https://doi.org/10.5281/zenodo.21296214"
     year: 2026
+  - type: article
+    authors:
+      - family-names: "Minasny"
+        given-names: "Budiman"
+      - family-names: "McBratney"
+        given-names: "Alex B."
+    title: "A conditioned Latin hypercube method for sampling in the presence of ancillary information"
+    journal: "Computers & Geosciences"
+    volume: 32
+    issue: 9
+    start: 1378
+    end: 1388
+    year: 2006
+    doi: "10.1016/j.cageo.2005.12.009"
+  - type: software
+    authors:
+      - family-names: "Wagoner"
+        given-names: "Erika"
+    title: "Conditioned Latin Hypercube Sampling in Python"
+    version: "1.0.1"
+    license: MIT
+    repository-code: "https://github.com/wagoner47/clhs_py"
+    year: 2019

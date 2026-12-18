@@ -1,11 +1,20 @@
 #!/usr/bin/env python
 r"""
-The following code has been improved and adapted from the original 'clhs_py' code of Erika Wagoner, which is available at https://github.com/wagoner47/clhs_py
-The following functions have been updated by Pablo De Weerdt to allow for error-free inclusion of categorical data and general debugging of the code:
-    - categorical_objective_func
-    - clhs_objective_func
-    - resample_worst
-    - clhs
+This code is adapted from the original 'clhs_py' code (version 1.0.1) of Erika Wagoner,
+available at https://github.com/wagoner47/clhs_py under the MIT licence.
+Changes by Pablo De Weerdt, for the correct inclusion of categorical and integer
+predictors and general debugging:
+    - clhs_objective_func: also returns the objective per sample; the correlation
+      objective uses all numeric predictors (continuous and integer)
+    - categorical_objective_func: keeps the sign per sample, so that samples of
+      under-represented classes are not selected for removal
+    - resample_worst, resample: replace the worst sample based on the objective of
+      all predictors (not only the continuous ones), breaking ties at random
+    - clhs: automatic weights (weights='auto'), stopping criteria (stopping_window,
+      stopping_tol) and optional tracking and plotting of the objective history
+    - removed: counts_matrix and continuous_objective_func (now part of
+      clhs_objective_func)
+The other functions are based on the original code.
 
 If you use the CLHS functionality, also cite: De Weerdt, P., Luca, S., Lin, L.,
 and Van De Vijver, E. (submitted), "Conditioned Subsampling of Legacy Boreholes for
@@ -22,6 +31,18 @@ I've also drawn heavily from the clhs R package of Roudier, Brugnard, Beaudette,
 and Louis (CRAN entry: https://CRAN.R-project.org/package=clhs; github:
 https://github.com/cran/clhs), but did not implement the cost option of their
 code, nor the DLHS option of Minasny & McBratney (2010)
+
+
+---LICENSE TEXT from 'clhs_py' code of Erika Wagoner---
+MIT License
+
+Copyright (c) 2019 Erika Wagoner and contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 """
 import numpy as np
 import pandas as pd
