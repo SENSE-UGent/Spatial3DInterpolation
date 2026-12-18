@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "spatial3dinterpolation"
-version = "0.3.0"
+version = "0.3.1"
 description = "Three-dimensional Inverse Distance Weighting (IDW) interpolation, conditioned Latin hypercube subsampling and validation metrics"
 readme = "README.md"
 authors = [
