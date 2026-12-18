@@ -51,3 +51,20 @@ references:
     title: "Conditioned Subsampling of Legacy Boreholes for Subsurface Model Validation"
     journal: "Geoscientific Model Development"
     status: "submitted"
+
+  - type: data
+    authors:
+      - family-names: "De Weerdt"
+        given-names: "Pablo"
+      - family-names: "Luca"
+        given-names: "Stijn"
+      - family-names: "Lin"
+        given-names: "Lin"
+      - family-names: "Van De Vijver"
+        given-names: "Ellen"
+    title: "Dataset for: Conditioned Subsampling of Legacy Boreholes for Subsurface Model Validation"
+    publisher:
+      name: "Zenodo"
+    doi: "10.5281/zenodo.21296214"
+    url: "https://doi.org/10.5281/zenodo.21296214"
+    year: 2026

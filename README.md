@@ -17,6 +17,12 @@ If you use the cLhss.py functions in your research, please cite the following pa
 **Full Reference:**
 De Weerdt, P., Luca, S., Lin, L., Van De Vijver, E.(submitted). *Conditioned Subsampling of Legacy Boreholes for Subsurface Model Validation*. Geoscientific Model Development. \
 
+If you use the derived dataset:
+
+**Full Reference:**
+De Weerdt, P., Luca, S., Lin, L., & Van De Vijver, E. (2026). Dataset for: Conditioned Subsampling of Legacy Boreholes for Subsurface Model Validation (Version 1.0.0) [Dataset]. Zenodo. \
+**DOI:** (https://doi.org/10.5281/zenodo.21296214)
+
 If you use the interpolation functions from interpolation.py in your research, please cite the following paper:
 
 **Full Reference:**
